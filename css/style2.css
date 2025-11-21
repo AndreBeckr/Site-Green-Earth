@@ -1,0 +1,118 @@
+.pag-login {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.tudo {
+  width: 420px;
+  background-color: transparent;
+  border: 2px solid rgba(255, 255, 255, .2);
+  color: white;
+  padding: 30px 40px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+  border-radius: 10px;
+  backdrop-filter: blur(50px);
+}
+
+.tudo h1 {
+  font-size: 36px;
+  text-align: center;
+}
+
+.login-acesso {
+  position: relative;
+  width: 100%;
+  height: 50px;
+  margin: 30px 0;
+}
+
+.login-acesso input {
+  width: 100%;
+  height: 100%;
+  background-color: transparent;
+  border: 2px solid rgba(255, 255, 255, .2);
+  outline: none;
+  font-size: 16px;
+  color: white;
+  padding: 20px 45px 20px 20px;
+  border-radius: 40px;
+}
+
+.login-acesso input::placeholder {
+  color: #c5c5c5;
+}
+
+.login-acesso i {
+  position: absolute;
+  right: 20px;
+  font-size: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.remember {
+  display: flex;
+  justify-content: space-between;
+  margin: -15px 0 15px;
+}
+
+.remember label input {
+  accent-color: white;
+  margin-right: 5px;
+}
+
+.remember a {
+  text-decoration: none;
+  color: white;
+}
+
+.remember a:hover {
+  text-decoration: underline;
+}
+
+.login-button {
+  width: 100%;
+  height: 50px;
+  background-color: #1bde5c;
+  border: none;
+  border-radius: 40px;
+  cursor: pointer;
+  font-size: 16px;
+  color: #2a332d;
+  font-weight: 600;
+  box-shadow: 0 0 10px rgba(0, 0, 0, .1);
+  margin-top: 20px;
+}
+
+.login-button:hover {
+  background-color: transparent;
+  border: 2px solid rgba(255, 255, 255, .2);
+  color: white;
+  transition: 0.5s;
+}
+
+.register {
+  font-size: 14px;
+  text-align: center;
+  margin: 20px 0 15px;
+}
+
+.register a {
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+}
+
+.register a:hover {
+  text-decoration: underline;
+
+}
+
+@media screen and (min-width:320px) and (max-width: 539px) {
+  .tudo {
+    width: 360px;
+  }
+
+}

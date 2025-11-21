@@ -1,0 +1,397 @@
+#container {
+  display: grid;
+  grid-template-columns: 2.5fr 1fr;
+  grid-template-rows: 20vh 70vh 10vh;
+  background-color: #1bde5c;
+  flex-wrap: nowrap;
+  height: 100vh;
+  width: 100vw;
+  outline: none;
+}
+
+.cabecalho-home {
+  width: 100%;
+  height: 100%;
+  background-color: #2a332d;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1rem;
+  grid-column-start: 1;
+  grid-column-end: 3;
+  position: relative;
+}
+
+.logo-header {
+  width: 150px;
+  height: auto;
+}
+
+.menu-site {
+  width: 100%;
+  background-color: #2a332d;
+  grid-column-start: 1;
+  grid-column-end: 3;
+  height: 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.menu-site ul {
+  gap: 2rem;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 1rem 0;
+}
+
+.menu-site ul li a {
+  font-size: 1.1rem;
+  font-weight: 400;
+  color: #fff;
+  text-decoration: none;
+  padding: 0.5rem;
+}
+
+.menu-site ul li {
+  cursor: pointer;
+  position: relative;
+  padding: 5px 0;
+}
+
+.menu-site ul li a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background-color: #1bde5c;
+  transition: width 0.2s ease;
+}
+
+.menu-site ul li a:hover::after {
+  width: 100%;
+  border-radius: 100%;
+}
+
+.login-link ul {
+  padding: 0;
+}
+
+.login-link {
+  display: flex;
+  position: fixed;
+  top: 0;
+  right: 0;
+}
+
+.login-link a {
+  font-size: 1.1rem;
+  text-decoration: none;
+  font-weight: 500;
+  color: #fff;
+}
+
+.login-link a::after {
+  content: '';
+  width: 0;
+  height: 2px;
+  background-color: #1bde5c;
+  transition: width 0.2s ease;
+  cursor: pointer;
+}
+
+.login-link a:hover::after {
+  width: 100%;
+  border-radius: 100%;
+}
+
+.pfotohome h2 {
+  text-transform: uppercase;
+  text-align: center;
+  margin-top: 3rem;
+  color: #1bde5c;
+  font-weight: 600;
+
+}
+
+.pfotohome p {
+  letter-spacing: 1px;
+  color: #fff;
+  line-height: 1.6;
+  width: 100%;
+  height: auto;
+  margin-top: 3rem;
+}
+
+.pfotohome {
+  margin-top: 20px;
+  height: auto;
+  font-size: 1.2rem;
+  max-width: 90%;
+  font-weight: 300;
+  margin: 0;
+  position: relative;
+  left: 20px;
+}
+
+.conteudo {
+  width: 100%;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 2rem;
+  grid-column-start: 1;
+  grid-column-end: 2;
+  background-color: #2a332d;
+}
+
+.area-lateral {
+  grid-column-start: 2;
+  grid-column-end: 3;
+  background-color: #2a332d;
+}
+
+.imgfotohome2 {
+  display: flex;
+  margin: 4rem;
+  width: 350px;
+  height: 300px;
+}
+
+.rodapé {
+  grid-column-start: 1;
+  grid-column-end: 3;
+  background-color: #2a332d;
+}
+
+.rodapé-information p {
+  font-style: italic;
+  letter-spacing: 0.5px;
+  color: #fff;
+  font-size: 1rem;
+  margin-top: 1.5rem;
+  text-align: center;
+  font-weight: 400;
+  flex-wrap: wrap;
+}
+
+.rodapé-information a {
+  background-color: #37ab5d;
+}
+
+
+/* Menu oculto por padrão */
+.menu-mobile {
+  outline: none;
+  overflow-y: auto;
+  position: fixed;
+  top: 0;
+  right: -100%;
+  width: 70%;
+  height: 100vh;
+  background-color: #2a332d;
+  z-index: 9;
+  transition: right 0.3s ease;
+}
+
+
+.menu-mobile ul {
+  gap: 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 1rem 0;
+}
+
+/* Botão de abrir */
+.btn-abrir {
+  font-size: 2rem;
+  color: white;
+  background-color: #2a332d;
+  cursor: pointer;
+  display: inline-block;
+}
+
+/* Menu oculto por padrão */
+.menu-mobile {
+  position: fixed;
+  top: 0;
+  right: -100%;
+  width: 70%;
+  height: 100vh;
+  background-color: #2a332d;
+  z-index: 9;
+  transition: right 0.3s ease;
+}
+
+/* Mostrar menu quando checkbox está marcado */
+#menu-toggle:checked~.menu-mobile {
+  right: 0;
+}
+
+/* Botão de fechar */
+.btn-fechar {
+  outline: none;
+  width: 50px;
+  display: block;
+  text-align: left;
+  padding: 1rem;
+  font-size: 4rem;
+  color: #2bc45e;
+  cursor: pointer;
+}
+
+/* Menu vertical */
+.menu-mobile nav ul {
+  display: flex;
+  flex-direction: column;
+  text-align: right;
+}
+
+
+.menu-mobile nav ul li a {
+  list-style: none;
+  color: #fff;
+  font-size: 20px;
+  font-weight: 300;
+  padding: 20px 8%;
+  display: block;
+  text-decoration: none;
+}
+
+.menu-mobile nav ul li a:hover {
+  background-color: #2bc45e;
+  color: #2a332d;
+}
+
+
+
+@media screen and (min-width: 320px) and (max-width: 539px) {
+  .menu-site {
+    display: none;
+  }
+
+  .imgfotohome2 {
+    display: none;
+  }
+
+  .logo-header {
+    width: 28%;
+    height: auto;
+    padding: 0;
+  }
+
+  #container {
+    grid-template-rows: auto auto auto;
+  }
+
+  .area-lateral,
+  .conteudo {
+    grid-column-start: 1;
+    grid-column-end: 3;
+  }
+
+  .imgfotohome2 {
+    margin: 1rem auto;
+    width: 50%;
+  }
+
+  .foto-paghome {
+    display: none;
+  }
+
+  .conteudo {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .pfotohome h2 {
+    margin-top: 0;
+  }
+
+  .pfotohome p {
+    width: auto;
+    font-size: 1.05rem;
+    margin-top: 0.8rem;
+    height: 5%;
+    margin-bottom: 2rem;
+  }
+}
+
+@media screen and (orientation: landscape) and (min-width:320px) and (max-width: 881px) {
+  
+  .imgfotohome2 {
+    display: none;
+  }
+
+  .rodapé-information {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    top: 9rem;
+  }
+
+  .pfotohome h2 {
+    margin-top: 0;
+  }
+
+
+}
+
+@media screen and (min-width: 540px) and (max-width: 1064px) {
+  .menu-site {
+    display: none;
+  }
+
+  #container {
+    grid-template-rows: auto 50vh auto;
+  }
+
+  .area-lateral,
+  .conteudo {
+    grid-column-start: 1;
+    grid-column-end: 3;
+  }
+
+  .imgfotohome2 {
+    margin: 1rem auto;
+    width: 50%;
+  }
+
+  .foto-paghome {
+    max-width: 6rem;
+    top: 3rem;
+  }
+
+  .pfotohome p {
+    font-size: 1rem;
+    margin-top: 3rem;
+    margin-bottom: 2rem;
+  }
+
+  .rodapé-information {
+    display: flex;
+    justify-content: flex-end;
+  }
+}
+
+@media screen and (min-width: 788px) and (max-width: 1063px) {
+  .pfotohome p {
+    font-size: 1.3rem;
+  }
+
+  .rodapé-information {
+    text-align: center;
+  }
+}
+
+@media screen and (min-width: 1065px) {
+
+  nav.menu-mobile,
+  .btn-abrir {
+    display: none;
+  }
+}

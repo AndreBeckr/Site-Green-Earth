@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;900&display=swap');
+
+* { 
+box-sizing: border-box; 
+margin: 0; 
+padding: 0;
+font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh;
+  background-color: #2a332d;
+  scrollbar-width: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.faq {
+    width: 1000px;
+}
+
+.faq h1 {
+    font-size: 3rem;
+    margin-bottom: 60px;
+    text-transform: uppercase;
+    color: #1bde5c;
+    font-weight: 500;
+}
+
+.faq-ul {
+    width: 100%;
+    list-style: none;
+}
+
+.faq-ul li {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.faq-ul li label {
+    padding: 15px 10px;
+    font-size: 18px;
+    font-weight: 500;
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.faq-ul li label span {
+    display: inline-block;
+    padding: 8px;
+    background-color: #2a332d;
+    color: #fff;
+    border-radius: 8px;
+    margin-right: 10px;
+}
+
+.faq-ul li label::before {
+    content: '+';
+    margin-right: 10px;
+    font-size: 24px;
+}
+
+.faq-ul input[type=radio] {
+    display: none;
+}
+
+.faq-ul .resposta {
+    color: #000;
+    padding: 0 14px;
+    background-color: #fff;
+    line-height: 32px;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height .5s, padding .5s;
+}
+
+.faq-ul input[type=radio]:checked + label + .resposta {
+    max-height: 400px;
+    padding: 10px 10px 20px;
+}
+
+.faq-ul input[type=radio]:checked + label span {
+    background-color: #1bde5c;
+}
+
+.faq-ul input[type=radio]:checked + label::before {
+    content: '-';
+}
+
+@media screen and (max-width:767px) {
+    .faq h1 {
+        font-size: 2rem;
+    }
+}
